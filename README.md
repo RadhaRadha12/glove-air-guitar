@@ -13,6 +13,12 @@ A wearable "air guitar": the player wears a glove on each hand and plays without
 3. The ultrasonic sensor measures distance, and the controller turns that distance into a volume level.
 4. The note is played through the speaker at that volume.
 
+## Reference
+
+The idea was based on the [Arduino Air Guitar by Vedika S.](https://share.google/T4iFEsUNfGzfS3Hel) (BlueStamp Engineering student portfolio). That build uses a glove with finger contacts for the strings, an HC-SR04 ultrasonic sensor to pick the pitch, an MPU6050 accelerometer to detect the strum, and a speaker driven by the Arduino.
+
+This version changes the design: the finger contacts are made from copper plates, wire and aluminium foil, the fingers choose the note, and the ultrasonic sensor sets the volume instead of the pitch.
+
 ## Status
 
 This write-up is based on the project description. Code, circuit details and photos will be added.
